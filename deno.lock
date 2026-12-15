@@ -1,23 +1,12 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/deno@^1.0.3": "1.0.5",
-    "jsr:@hono/hono@^4.13.9": "4.13.27",
     "jsr:@hono/hono@^5.0.1": "5.0.3",
     "jsr:@std/encoding@0.221": "0.221.0",
     "jsr:@std/encoding@^1.0.11": "1.0.11",
     "jsr:@wok/djwt@^3.0.2": "3.0.2"
   },
   "jsr": {
-    "@hono/deno@1.0.5": {
-      "integrity": "e253c4bf1e74466b279c6f8f5bb894f8981fc86c54f618a766ed0493391e7f63",
-      "dependencies": [
-        "jsr:@hono/hono@^4.13.9"
-      ]
-    },
-    "@hono/hono@4.13.27": {
-      "integrity": "adb354c50c7b81d3141b12be246853c2c38f0bfee7fbe517eb00a7951444940f"
-    },
     "@hono/hono@5.0.3": {
       "integrity": "4eb0206bf0450fec6b0801dfb9e8dc31168378ef3b06bcce696074b6614366cf"
     },
@@ -36,7 +25,6 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/deno@^1.0.3",
       "jsr:@hono/hono@^5.0.1",
       "jsr:@std/encoding@^1.0.11",
       "jsr:@wok/djwt@^3.0.2"
