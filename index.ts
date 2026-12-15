@@ -1,4 +1,3 @@
-import { serveStatic } from "@hono/deno";
 import { Hono } from "@hono/hono";
 import { HTTPException } from "@hono/hono/http-exception";
 
@@ -34,7 +33,7 @@ app.get("/", (c) => {
 app.post("/subscriptions", async (c) => {
   const params = await c.req.json();
   if (params !== null && typeof params === "object") {
-    params.id ??= crypto.randomUUID();
+    (params as Record<string, string>).id ??= crypto.randomUUID();
   }
   if (
     !isSubscription(params) || params.id.length < 36 ||
