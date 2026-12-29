@@ -1,14 +1,14 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^5.0.3": "5.0.4",
+    "jsr:@hono/hono@^5.0.5": "5.0.6",
     "jsr:@std/encoding@0.221": "0.221.0",
     "jsr:@std/encoding@^1.0.11": "1.0.11",
     "jsr:@wok/djwt@^3.0.2": "3.0.2"
   },
   "jsr": {
-    "@hono/hono@5.0.4": {
-      "integrity": "ab49cf99a95cfd05534fb5eccca8bee493b943517f0e7cd825bcee492c5601dc"
+    "@hono/hono@5.0.6": {
+      "integrity": "a6fbb2db213c6ac21f5cd8e33fac268af412842bf7f157c1f0a837d5c6407391"
     },
     "@std/encoding@0.221.0": {
       "integrity": "d1dd76ef0dc5d14088411e6dc1dede53bf8308c95d1537df1214c97137208e45"
@@ -25,7 +25,7 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^5.0.3",
+      "jsr:@hono/hono@^5.0.5",
       "jsr:@std/encoding@^1.0.11",
       "jsr:@wok/djwt@^3.0.2"
     ]
